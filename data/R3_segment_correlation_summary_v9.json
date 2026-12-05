@@ -1,0 +1,273 @@
+{
+  "n_mc": 10000,
+  "filter": "F2_mrd280_330",
+  "cases": {
+    "shared": null,
+    "shared_r1": 1.0,
+    "half": 0.5,
+    "indep": 0.0
+  },
+  "method": "Snow density shared per segment; freeboards per matchup; delta and rho_i with shared fraction r (shared: v7 routine).",
+  "configurations": {
+    "25km_F2_mrd280_330_shared": {
+      "n_segments": 3443,
+      "median_hs_sigma_m": 0.03824928999128938,
+      "median_hi_sigma_m": 0.4522921186883732,
+      "frac_meeting_mrd380": 0.6915480685448736,
+      "frac_meeting_mrd330": 0.0,
+      "runtime_s": 68.3,
+      "by_region": {
+        "Weddell": {
+          "n_segments": 1926,
+          "median_hs_sigma_m": 0.04009857379118007,
+          "median_hi_sigma_m": 0.4668737419185758,
+          "frac_meeting_mrd380": 0.6396677050882659,
+          "frac_meeting_mrd330": 0.0
+        },
+        "Weddell_W": {
+          "n_segments": 445,
+          "median_hs_sigma_m": 0.08910126779723442,
+          "median_hi_sigma_m": 0.881390297769375,
+          "frac_meeting_mrd380": 0.20674157303370785,
+          "frac_meeting_mrd330": 0.0
+        },
+        "Weddell_E": {
+          "n_segments": 1481,
+          "median_hs_sigma_m": 0.034656893542682504,
+          "median_hi_sigma_m": 0.41940194905306954,
+          "frac_meeting_mrd380": 0.7697501688048616,
+          "frac_meeting_mrd330": 0.0
+        },
+        "Ross": {
+          "n_segments": 1517,
+          "median_hs_sigma_m": 0.03630035302082775,
+          "median_hi_sigma_m": 0.44116401035109115,
+          "frac_meeting_mrd380": 0.7574159525379037,
+          "frac_meeting_mrd330": 0.0
+        },
+        "MYI_obs": {
+          "n_segments": 347,
+          "median_hs_sigma_m": 0.08983020688169704,
+          "median_hi_sigma_m": 0.8370140208160401,
+          "frac_meeting_mrd380": 0.23919308357348704,
+          "frac_meeting_mrd330": 0.0
+        },
+        "FYI_obs": {
+          "n_segments": 3096,
+          "median_hs_sigma_m": 0.03617230616260559,
+          "median_hi_sigma_m": 0.4370224683888645,
+          "frac_meeting_mrd380": 0.7422480620155039,
+          "frac_meeting_mrd330": 0.0
+        }
+      }
+    },
+    "25km_F2_mrd280_330_shared_r1": {
+      "n_segments": 3443,
+      "median_hs_sigma_m": 0.03820550012836934,
+      "median_hi_sigma_m": 0.4520299229413085,
+      "frac_meeting_mrd380": 0.6906767354051699,
+      "frac_meeting_mrd330": 0.0,
+      "runtime_s": 83.7,
+      "by_region": {
+        "Weddell": {
+          "n_segments": 1926,
+          "median_hs_sigma_m": 0.040098245675234526,
+          "median_hi_sigma_m": 0.46724349129209614,
+          "frac_meeting_mrd380": 0.6417445482866043,
+          "frac_meeting_mrd330": 0.0
+        },
+        "Weddell_W": {
+          "n_segments": 445,
+          "median_hs_sigma_m": 0.08827306273163996,
+          "median_hi_sigma_m": 0.8887928913491353,
+          "frac_meeting_mrd380": 0.20898876404494382,
+          "frac_meeting_mrd330": 0.0
+        },
+        "Weddell_E": {
+          "n_segments": 1481,
+          "median_hs_sigma_m": 0.034663521700075785,
+          "median_hi_sigma_m": 0.4200458323107674,
+          "frac_meeting_mrd380": 0.7717758271438218,
+          "frac_meeting_mrd330": 0.0
+        },
+        "Ross": {
+          "n_segments": 1517,
+          "median_hs_sigma_m": 0.036273480642198166,
+          "median_hi_sigma_m": 0.44089944575900686,
+          "frac_meeting_mrd380": 0.7528015820698748,
+          "frac_meeting_mrd330": 0.0
+        },
+        "MYI_obs": {
+          "n_segments": 347,
+          "median_hs_sigma_m": 0.09016540071226595,
+          "median_hi_sigma_m": 0.8361140794718773,
+          "frac_meeting_mrd380": 0.2420749279538905,
+          "frac_meeting_mrd330": 0.0
+        },
+        "FYI_obs": {
+          "n_segments": 3096,
+          "median_hs_sigma_m": 0.036204541661587604,
+          "median_hi_sigma_m": 0.43790657652351295,
+          "frac_meeting_mrd380": 0.7409560723514211,
+          "frac_meeting_mrd330": 0.0
+        }
+      }
+    },
+    "25km_F2_mrd280_330_half": {
+      "n_segments": 3443,
+      "median_hs_sigma_m": 0.03241332822181474,
+      "median_hi_sigma_m": 0.34689932037614524,
+      "frac_meeting_mrd380": 0.7972698228289282,
+      "frac_meeting_mrd330": 0.0005808887598024978,
+      "runtime_s": 81.7,
+      "by_region": {
+        "Weddell": {
+          "n_segments": 1926,
+          "median_hs_sigma_m": 0.033431129148173186,
+          "median_hi_sigma_m": 0.3572563920645556,
+          "frac_meeting_mrd380": 0.7414330218068536,
+          "frac_meeting_mrd330": 0.0010384215991692627
+        },
+        "Weddell_W": {
+          "n_segments": 445,
+          "median_hs_sigma_m": 0.06631557674146564,
+          "median_hi_sigma_m": 0.6857236658616326,
+          "frac_meeting_mrd380": 0.3101123595505618,
+          "frac_meeting_mrd330": 0.0
+        },
+        "Weddell_E": {
+          "n_segments": 1481,
+          "median_hs_sigma_m": 0.02946493569255234,
+          "median_hi_sigma_m": 0.32417043123841566,
+          "frac_meeting_mrd380": 0.8710330857528696,
+          "frac_meeting_mrd330": 0.0013504388926401081
+        },
+        "Ross": {
+          "n_segments": 1517,
+          "median_hs_sigma_m": 0.0309993433702459,
+          "median_hi_sigma_m": 0.3363620882825267,
+          "frac_meeting_mrd380": 0.8681608437705999,
+          "frac_meeting_mrd330": 0.0
+        },
+        "MYI_obs": {
+          "n_segments": 347,
+          "median_hs_sigma_m": 0.06618606425151874,
+          "median_hi_sigma_m": 0.6483049755790442,
+          "frac_meeting_mrd380": 0.3371757925072046,
+          "frac_meeting_mrd330": 0.0
+        },
+        "FYI_obs": {
+          "n_segments": 3096,
+          "median_hs_sigma_m": 0.03088575248092658,
+          "median_hi_sigma_m": 0.33582385933473524,
+          "frac_meeting_mrd380": 0.8488372093023255,
+          "frac_meeting_mrd330": 0.0006459948320413437
+        }
+      }
+    },
+    "25km_F2_mrd280_330_indep": {
+      "n_segments": 3443,
+      "median_hs_sigma_m": 0.02364353918429345,
+      "median_hi_sigma_m": 0.20827650444759846,
+      "frac_meeting_mrd380": 0.939297124600639,
+      "frac_meeting_mrd330": 0.24310194597734533,
+      "runtime_s": 93.0,
+      "by_region": {
+        "Weddell": {
+          "n_segments": 1926,
+          "median_hs_sigma_m": 0.024183683806832557,
+          "median_hi_sigma_m": 0.21344149543124763,
+          "frac_meeting_mrd380": 0.9231568016614745,
+          "frac_meeting_mrd330": 0.23208722741433022
+        },
+        "Weddell_W": {
+          "n_segments": 445,
+          "median_hs_sigma_m": 0.03466646601108894,
+          "median_hi_sigma_m": 0.34929072038548437,
+          "frac_meeting_mrd380": 0.7842696629213484,
+          "frac_meeting_mrd330": 0.0449438202247191
+        },
+        "Weddell_E": {
+          "n_segments": 1481,
+          "median_hs_sigma_m": 0.022044794933123134,
+          "median_hi_sigma_m": 0.1919306802103662,
+          "frac_meeting_mrd380": 0.9648885887913572,
+          "frac_meeting_mrd330": 0.28831870357866307
+        },
+        "Ross": {
+          "n_segments": 1517,
+          "median_hs_sigma_m": 0.0230294753597405,
+          "median_hi_sigma_m": 0.20312625794517397,
+          "frac_meeting_mrd380": 0.959789057350033,
+          "frac_meeting_mrd330": 0.25708635464733026
+        },
+        "MYI_obs": {
+          "n_segments": 347,
+          "median_hs_sigma_m": 0.032442208103964594,
+          "median_hi_sigma_m": 0.3166637237481516,
+          "frac_meeting_mrd380": 0.792507204610951,
+          "frac_meeting_mrd330": 0.09221902017291066
+        },
+        "FYI_obs": {
+          "n_segments": 3096,
+          "median_hs_sigma_m": 0.02294500492091335,
+          "median_hi_sigma_m": 0.2014408003748893,
+          "frac_meeting_mrd380": 0.9557493540051679,
+          "frac_meeting_mrd330": 0.2600129198966408
+        }
+      }
+    },
+    "25km_F2_mrd280_330_freeboard-only": {
+      "n_segments": 3443,
+      "median_hs_sigma_m": 0.014505667964038212,
+      "median_hi_sigma_m": 0.06812711065430865,
+      "frac_meeting_mrd380": 1.0,
+      "frac_meeting_mrd330": 1.0,
+      "runtime_s": 58.0,
+      "by_region": {
+        "Weddell": {
+          "n_segments": 1926,
+          "median_hs_sigma_m": 0.013996956734766712,
+          "median_hi_sigma_m": 0.06485747669737685,
+          "frac_meeting_mrd380": 1.0,
+          "frac_meeting_mrd330": 1.0
+        },
+        "Weddell_W": {
+          "n_segments": 445,
+          "median_hs_sigma_m": 0.012501392004296294,
+          "median_hi_sigma_m": 0.049895305158345116,
+          "frac_meeting_mrd380": 1.0,
+          "frac_meeting_mrd330": 1.0
+        },
+        "Weddell_E": {
+          "n_segments": 1481,
+          "median_hs_sigma_m": 0.014500862301505288,
+          "median_hi_sigma_m": 0.06901924926863476,
+          "frac_meeting_mrd380": 1.0,
+          "frac_meeting_mrd330": 1.0
+        },
+        "Ross": {
+          "n_segments": 1517,
+          "median_hs_sigma_m": 0.015204173309764512,
+          "median_hi_sigma_m": 0.07246257480023272,
+          "frac_meeting_mrd380": 1.0,
+          "frac_meeting_mrd330": 1.0
+        },
+        "MYI_obs": {
+          "n_segments": 347,
+          "median_hs_sigma_m": 0.011962495927675483,
+          "median_hi_sigma_m": 0.04557040505206584,
+          "frac_meeting_mrd380": 1.0,
+          "frac_meeting_mrd330": 1.0
+        },
+        "FYI_obs": {
+          "n_segments": 3096,
+          "median_hs_sigma_m": 0.015059007829118967,
+          "median_hi_sigma_m": 0.06993781895273099,
+          "frac_meeting_mrd380": 1.0,
+          "frac_meeting_mrd330": 1.0
+        }
+      }
+    }
+  }
+}

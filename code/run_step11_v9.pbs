@@ -1,0 +1,12 @@
+#!/bin/bash
+#PBS -P gv90
+#PBS -q normalbw
+#PBS -l ncpus=1,mem=32GB,walltime=02:00:00,storage=gdata/gv90
+#PBS -l wd
+#PBS -N step11_v9
+#PBS -j oe
+#PBS -o /g/data/gv90/xl1657/phd/MS3_JSTARS_R2/logs/step11_v9.out
+module load python3/3.9.2
+source ~/cryo2ice_env/bin/activate
+cd /g/data/gv90/xl1657/phd/MS3_JSTARS_R2/code
+python -u R3_Step11_v9_segment_correlation.py
