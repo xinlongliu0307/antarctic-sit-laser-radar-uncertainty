@@ -1,0 +1,16 @@
+#!/bin/bash
+#PBS -P gv90
+#PBS -q normalbw
+#PBS -l ncpus=8,mem=64GB,walltime=02:00:00,storage=gdata/gv90
+#PBS -l wd
+#PBS -N E212b
+#PBS -j oe
+#PBS -o /g/data/gv90/xl1657/phd/thesis_E2-12/logs/E212b_job.out
+module load python3/3.9.2
+source ~/cryo2ice_env/bin/activate
+cd /g/data/gv90/xl1657/phd/thesis_E2-12/code_thesis
+echo "host: $(hostname)  start: $(date)"
+python -u R3_Step03b_delta_sweep_E212b.py > ../logs/sweep_E212b.log 2>&1
+echo "sweep exit code: $?"
+python -u R3_Step05_E212_fig47.py > ../logs/fig47_E212b.log 2>&1
+echo "figure exit code: $?   end: $(date)"

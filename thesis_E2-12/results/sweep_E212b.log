@@ -1,0 +1,74 @@
+========================================================================
+R3 Step 02 v4: Coupled delta-h_s with regional rho_i
+  *** Alex's 29 April 2026 refinement: per-segment Alexandrov ***
+  rho_i FYI (E. Weddell, Ross): mu=916.7, sigma=35.7 kg/m^3
+  rho_i MYI (W. Weddell only):  mu=882.0, sigma=23.0 kg/m^3
+  Soft upper cap at 940.0 kg/m^3 (no lower bound)
+  Weddell aggregate = sample-weighted union of E. + W. Weddell
+  rho_s: Gaussian mu=330.0, sigma=70.0 (no clipping)
+  delta: Gaussian(mu=0.7, sigma=0.2), clipped (0.3, 1.0)
+  rho_w = 1024.0 (FIXED), N_MC = 10,000
+========================================================================
+Loaded 65,165 matchups (positive-fb filtered)
+  Weddell     : 37,833
+  Weddell_W   : 9,831
+  Weddell_E   : 28,002
+  Ross        : 27,332
+
+Weddell aggregate composition:
+  Eastern Weddell (FYI): 28,002 segments (74.0%)
+  Western Weddell (MYI): 9,831 segments (26.0%)
+
+Per-segment rho_i parameter assignment:
+  Segments at FYI (916.7, 35.7): 55,334
+  Segments at MYI (882.0, 23.0): 9,831
+
+========================================================================
+EXPERIMENT A — Full simultaneous perturbation (5 params, coupled)
+  *** Per-segment regional rho_i (Alex 29 April 2026) ***
+  Accumulating full MC draw histograms for Figure 1
+========================================================================
+  Exp A: 50,000/65,165 (77%, 833s)
+  Exp A: 65,165/65,165 (100%, 1035s)
+
+--- Experiment A Results (regional Alexandrov, 940 cap) ---
+  Weddell      (n=37,833): h_i=1.790 +/- 0.665 m, 90%CI=[0.692,2.822], width=2.131 m
+  Weddell_W    (n=9,831): h_i=2.621 +/- 0.844 m, 90%CI=[1.207,3.938], width=2.731 m
+  Weddell_E    (n=28,002): h_i=1.498 +/- 0.602 m, 90%CI=[0.511,2.431], width=1.920 m
+  Ross         (n=27,332): h_i=1.658 +/- 0.632 m, 90%CI=[0.630,2.640], width=2.011 m
+
+--- MC Draw Histogram Totals ---
+  Weddell     : 376,550,721 draws accumulated (expected: 378,330,000)
+  Weddell_W   : 97,151,031 draws accumulated (expected: 98,310,000)
+  Weddell_E   : 279,399,690 draws accumulated (expected: 280,020,000)
+  Ross        : 271,895,671 draws accumulated (expected: 273,320,000)
+  Saved: /g/data/gv90/xl1657/phd/M3_workspace/output/R3_ExpA_d070_v4.npz
+
+========================================================================
+EXPERIMENT B — Variance decomposition (5 params)
+  *** Per-segment regional rho_i (Alex 29 April 2026) ***
+========================================================================
+
+E2-12 sweep: the four other parameters do not depend on sigma_delta
+  fb_is2   done
+  fb_cs2   done
+  rho_s    done
+  rho_i    done
+  sigma_delta = 0.02: Weddell d=0.4 r=69.9  Weddell_W d=0.6 r=76.4  Weddell_E d=0.4 r=65.9  Ross d=0.4 r=70.6  all d=0.4 r=70.2
+  sigma_delta = 0.05: Weddell d=2.8 r=68.2  Weddell_W d=3.6 r=74.0  Weddell_E d=2.4 r=64.6  Ross d=2.4 r=69.1  all d=2.6 r=68.6
+  sigma_delta = 0.10: Weddell d=11.8 r=61.9  Weddell_W d=14.6 r=65.6  Weddell_E d=10.0 r=59.6  Ross d=10.1 r=63.7  all d=11.1 r=62.7
+  sigma_delta = 0.15: Weddell d=26.9 r=51.3  Weddell_W d=32.1 r=52.2  Weddell_E d=23.4 r=50.7  Ross d=23.7 r=54.1  all d=25.6 r=52.4
+  sigma_delta = 0.20: Weddell d=42.1 r=40.6  Weddell_W d=48.2 r=39.8  Weddell_E d=37.6 r=41.3  Ross d=38.0 r=43.9  all d=40.4 r=42.0
+  sigma_delta = 0.25: Weddell d=52.6 r=33.3  Weddell_W d=58.7 r=31.7  Weddell_E d=47.9 r=34.5  Ross d=48.3 r=36.6  all d=50.9 r=34.6
+  sigma_delta = 0.30: Weddell d=59.2 r=28.6  Weddell_W d=65.0 r=26.9  Weddell_E d=54.6 r=30.0  Ross d=55.0 r=31.9  all d=57.5 r=30.0
+  sigma_delta = 0.40: Weddell d=66.5 r=23.5  Weddell_W d=71.8 r=21.7  Weddell_E d=62.2 r=25.0  Ross d=62.5 r=26.5  all d=64.9 r=24.7
+
+Saved: /g/data/gv90/xl1657/phd/thesis_E2-12/out/R3_delta_sweep_E212.csv
+
+Check at sigma_delta = 0.20 (Figure 4.5 vs sweep), rho_i / delta, %:
+  Weddell    Fig4.5  40.6 /  42.1   sweep  40.6 /  42.1
+  Weddell_W  Fig4.5  39.8 /  48.2   sweep  39.8 /  48.2
+  Weddell_E  Fig4.5  41.3 /  37.6   sweep  41.3 /  37.6
+  Ross       Fig4.5  43.9 /  38.0   sweep  43.9 /  38.0
+  all        Fig4.5  42.0 /  40.4   sweep  42.0 /  40.4
+  largest difference: 0.000 percentage points
