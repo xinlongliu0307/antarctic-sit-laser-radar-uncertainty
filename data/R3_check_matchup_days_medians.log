@@ -1,0 +1,15 @@
+file   : /g/data/gv90/xl1657/phd/M2_workspace/output/snow_thickness/snow_thickness_with_amsr2_all.csv
+columns: ['lat', 'lon', 'cs2_rfb', 'is2_fb_wm', 'is2_fb_mean', 'is2_fb_std', 'is2_fb_unc_mean', 'n_is2', 'n_strong', 'n_weak', 'date', 'year_month', 'snow_thickness', 'snow_thickness_unc', 'AMSR2_SIC', 'AMSR2_snow_depth']
+matchups: {'Weddell': 47735, 'Ross': 34606} (published: Weddell 47735, Ross 34606)
+
+CHECK 2  snow-depth medians (m)
+  Ross     n= 34606  negative= 12.0%  median all=0.134  median positive only=0.156
+  Weddell  n= 47735  negative= 11.1%  median all=0.162  median positive only=0.188
+  Pooled   n= 82341  negative= 11.5%  median all=0.149  median positive only=0.173
+  ESS Table 1 medians: Weddell 0.188, Ross 0.156
+
+CHECK 1  days and tracks (manuscript: 352 days)
+  days with matchups: 352
+  no track, orbit or file column in the CSV
+  tracks by 200 km gaps, in file order: 714
+  the same, counted within each sector: {'Ross': 334, 'Weddell': 376}
