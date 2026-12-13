@@ -4,7 +4,7 @@ Analysis code and derived data for:
 
 > Liu, X., Tilling, R. L., Fraser, A. D., Corney, S. P., and Heil, P.
 > **Bulk sea-ice density and Ku-band penetration co-dominate the parametric uncertainty of Antarctic sea-ice thickness retrieval from coupled laser–radar altimetry.**
-> Resubmitted to *Remote Sensing of Environment*, 29 October 2026 (revision of manuscript RSE-D-26-03119).
+> Manuscript in preparation for journal submission.
 
 Archived on Zenodo: https://doi.org/10.5281/zenodo.20409432. The citation will be updated on acceptance.
 
