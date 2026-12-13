@@ -2,13 +2,12 @@
 """
 R3_Step10_snow_swap_figures_v9.py
 ==================================
-*** v9 CHANGES (September 2026, RSE-D-26-03119 resubmission): ***
+*** v9 CHANGES (September 2026): ***
   - Reads the Step 09 v7 output (per-matchup mixture expected rho_i from the
     collocated Melsheimer MYI concentration; sector rule retired)
   - Figure C2_02 gains a third panel (c): median Delta h_i as a function of
     the penetration fraction used to produce the C2I snow (delta 0.40-1.00),
     per product and sector, from R3_snow_swap_delta_sweep_v7.csv
-    (Reviewer 3 major comment 5)
   - Parameter annotation states the mixture prior instead of the sector rule
   - Output directory figures_v7
 

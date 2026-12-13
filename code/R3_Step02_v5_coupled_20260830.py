@@ -2,13 +2,12 @@
 """
 R3_Step02_v5_coupled_20260830.py
 ================================
-Derived from R3_Step02_v4_coupled.py (submitted state, RSE-D-26-03119).
+Derived from R3_Step02_v4_coupled.py.
 
 Change: variance shares are no longer renormalised. Single-parameter variances
 are divided by the Experiment A simultaneous variance rather than by their own
 sum, so the delta-rho_i interaction is reported rather than absorbed.
 
-Addresses Reviewer 3 major comment 8 and Reviewer 1 comment 6.
 Author: Xinlong Liu | 30 August 2026
 """
 

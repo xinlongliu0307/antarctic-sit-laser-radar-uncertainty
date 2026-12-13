@@ -1,13 +1,13 @@
 """
 R3_config_v4.py — Shared configuration (v4, Alex 29 April 2026 refinement)
 ==========================================================================
-Additions for the RSE-D-26-03119 resubmission (September 2026):
+Additions (September 2026):
   - Melsheimer et al. (2023) ice-type product paths (Step 12 download)
   - get_regional_rho_i_params() gains an observed-ice-type mode (Step 13)
   - Two-component mixture prior sample_rho_i_mixture() (Step 02 v7, primary)
   - REGIONS_V6 adds the observed ice-type strata MYI_obs / FYI_obs
   Longitude rule (v5) and binary class at 50 % (v6) retained as sensitivity
-  cases; see Reviewer 3 major comment 7.
+  cases.
 
 Change from previous version (sample-weighted Weddell aggregate):
   - Added per-segment regional rho_i parameterisation lookup
@@ -200,7 +200,7 @@ def get_regional_rho_i_params(subsectors, icetype=None, unclassified_as='FYI'):
     lie within 40-60 % MYI concentration, so the binary class is threshold-
     sensitive there. The mixture prior (sample_rho_i_mixture) is therefore
     the primary treatment; this function's two modes are the sensitivity
-    cases for Reviewer 3 comment 7.
+    cases.
 
     Parameters
     ----------

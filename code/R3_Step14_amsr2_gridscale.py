@@ -2,8 +2,7 @@
 """
 R3_Step14_amsr2_gridscale.py — CRYO2ICE vs AMSR2 snow at the AMSR2 grid scale
 ==============================================================================
-Answers Reviewer 1 comment 3, Reviewer 2 other comments 6-7 and Reviewer 3
-major comment 10 (RSE-D-26-03119): the along-track CRYO2ICE snow thickness is
+The along-track CRYO2ICE snow thickness is
 aggregated to the AMSR2 grid and matched to the same day before comparison,
 so that many matchups are no longer compared with one grid value.
 

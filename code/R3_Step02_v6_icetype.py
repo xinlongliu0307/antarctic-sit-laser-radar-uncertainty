@@ -10,8 +10,7 @@ instead of by longitude sub-sector. Experiment B is additionally reported for
 the two observed ice-type strata (MYI_obs, FYI_obs) pooled across sectors.
 
 Every difference between the _v6 and _v5 outputs is attributable to the
-ice-type classification alone. Addresses Reviewer 3 major comment 7 and
-Reviewer 2 other comments 3-4 (RSE-D-26-03119).
+ice-type classification alone.
 
 Input : {M3_OUTPUT}/R3_input_d070_icetype.pkl   (from R3_Step13)
 Output: {M3_OUTPUT}/R3_ExpA_d070_v6.npz, {M3_OUTPUT}/R3_ExpB_d070_v6.json

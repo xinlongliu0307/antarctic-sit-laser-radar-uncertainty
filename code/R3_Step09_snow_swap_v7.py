@@ -4,13 +4,13 @@ R3_Step09_snow_swap_v7.py
 ==========================
 Controlled snow-thickness substitution experiment under Option One framing.
 
-*** v7 CHANGES (September 2026, RSE-D-26-03119 resubmission): ***
+*** v7 CHANGES (September 2026): ***
   - Bulk sea-ice density per matchup = expected value of the two-component
     mixture prior, f*882.0 + (1-f)*916.7, with f the drift-corrected
     Melsheimer et al. (2023) MYI concentration collocated on the matchup date
     (same grid lookup as R3_Step13). Replaces the sector rule (W. Weddell = MYI).
     The sector-rule value is kept in 'rho_i_sector' for comparison.
-  - NEW: delta sweep of the replacement experiment (Reviewer 3 comment 5).
+  - NEW: delta sweep of the replacement experiment.
     The delivered C2I snow was produced with delta = 0.70; for delta in
     0.40..1.00 the C2I snow is rescaled as h_s(delta) = h_s(0.70) * 0.70/delta
     (exact under Eq. 2 at fixed rho_s) and Delta h_i recomputed per product
@@ -90,7 +90,7 @@ RHO_I_FYI = RHO_I_FYI_MU           # 916.7
 RHO_I_MYI = RHO_I_MYI_MU           # 882.0
 RHO_I_CAP = RHO_I_UPPER_CAP        # 940.0
 
-# delta sweep for the replacement experiment (Reviewer 3 comment 5)
+# delta sweep for the replacement experiment
 DELTA_SWEEP = np.round(np.arange(0.40, 1.001, 0.05), 2)
 
 # Sub-sector to rho_i mapping

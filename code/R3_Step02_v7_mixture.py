@@ -12,9 +12,6 @@ This is the primary treatment; v6 (binary class at 50 %) and v5 (longitude
 rule) are the sensitivity cases. The MYI_obs/FYI_obs reporting strata still
 use the 50 % class to select segments; the prior itself does not.
 
-Addresses Reviewer 3 major comment 7 and Reviewer 2 other comments 3-4
-(RSE-D-26-03119).
-
 Input : {M3_OUTPUT}/R3_input_d070_icetype.pkl   (from R3_Step13)
 Output: {M3_OUTPUT}/R3_ExpA_d070_v7.npz, {M3_OUTPUT}/R3_ExpB_d070_v7.json
 Author: Xinlong Liu | September 2026

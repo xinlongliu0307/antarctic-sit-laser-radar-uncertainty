@@ -2,8 +2,7 @@
 """
 R3_Step13_icetype_collocation.py — Per-matchup sea-ice type from Melsheimer et al. (2023)
 ===========================================================================================
-Answers Reviewer 3 major comment 7 and Reviewer 2 other comments 3-4 (RSE-D-26-03119):
-ice type is assigned to each CRYO2ICE matchup from the Bremen ASCAT+AMSR2 product on the
+Ice type is assigned to each CRYO2ICE matchup from the Bremen ASCAT+AMSR2 product on the
 matchup date, instead of by longitude sub-sector.
 
 Inputs

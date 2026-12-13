@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 R3_Step15_state_dependent_delta.py — Run 4: penetration fraction conditioned on
-snow and ice state (Reviewer 3 major comment 4, RSE-D-26-03119)
+snow and ice state
 ==============================================================================
 The primary analysis samples delta ~ N(0.70, 0.20) independently of the snow
 and ice state. This script repeats the variance decomposition with the MEAN of

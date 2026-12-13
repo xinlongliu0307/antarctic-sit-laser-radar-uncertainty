@@ -5,7 +5,7 @@ R3_Step11_v7_segment_uncertainty.py
 Segment-scale sea-ice thickness and snow depth uncertainty, benchmarked against
 the CRISTAL Mission Requirements Document (ESA-EOPSM-CPTM-MRD-3350, Issue 3.0).
 
-v7 changes (September 2026, RSE-D-26-03119 resubmission)
+v7 changes (September 2026)
   * bulk ice density follows the per-matchup MIXTURE prior (Step 02 v7): within a
     segment the MYI weight is the segment-mean collocated Melsheimer MYI
     concentration f_seg; each realisation draws ONE component (Bernoulli f_seg)
